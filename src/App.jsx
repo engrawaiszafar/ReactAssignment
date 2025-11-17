@@ -1,10 +1,14 @@
+// src/App.jsx
 import './App.css'
 
 function App() {
   return (
-    <div className="App">
-       <h1>Hello World!</h1>
-       <p>Here is my assignment for: Exercise - Client-side frameworks</p>
+    <div className="container">
+      <div className="card">
+        <h1>Hello World!</h1>
+        <p>Trying some changes now</p>
+        <button className="btn">Click Me</button>
+      </div>
     </div>
   )
 }
